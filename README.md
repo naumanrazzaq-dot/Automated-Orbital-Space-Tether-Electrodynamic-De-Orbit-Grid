@@ -1,0 +1,1 @@
+# Automated-Orbital-Space-Tether-Electrodynamic-De-Orbit-Grid
